@@ -1,1 +1,0 @@
-# trincademes.github.io
