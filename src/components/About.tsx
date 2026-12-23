@@ -118,8 +118,8 @@ export const About: React.FC = () => {
               Disponibilidade
             </h4>
             <p className="text-xs text-zinc-300 leading-relaxed mb-3">
-              Habilitado com CNH B. Disponível para atuação em modelo presencial, híbrido ou
-              remoto na região de Sorocaba e São Paulo.
+              Habilitado com CNH B. Disponível para atuação presencial, híbrida ou remota a
+              partir de Sorocaba, SP.
             </p>
             <div className="flex items-center gap-2 text-xs text-emerald-400 font-mono">
               <CheckCircle2 className="w-3.5 h-3.5" />

@@ -21,7 +21,7 @@ export const Hero: React.FC = () => {
             Pedro Vieira Cavalciuk
           </h1>
           <p className="text-base sm:text-lg font-mono text-zinc-400 mb-6">
-            Desenvolvimento Backend • APIs REST • Integrações com IA
+            Backend • Dados &amp; Power BI • IA e Automação com LLMs
           </p>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl mb-8">
             {personal.summary}
@@ -90,28 +90,28 @@ export const Hero: React.FC = () => {
             </div>
             <div className="space-y-1.5 text-zinc-300">
               <p>
-                <span className="text-zinc-500">"cargo":</span>{' '}
-                <span className="text-emerald-400">"Assistente de Suporte de Software @ Alumisoft"</span>,
+                <span className="text-zinc-500">"objetivo":</span>{' '}
+                <span className="text-emerald-400">"Júnior • Backend, Dados &amp; IA"</span>,
               </p>
               <p>
                 <span className="text-zinc-500">"foco":</span>{' '}
-                <span className="text-zinc-200">"Backend &amp; APIs REST"</span>,
+                <span className="text-zinc-200">"APIs REST, SQL &amp; Automação"</span>,
               </p>
               <p>
                 <span className="text-zinc-500">"linguagens":</span>{' '}
-                <span className="text-zinc-400">["Python", "Java", "C#", "SQL"]</span>,
+                <span className="text-zinc-400">["Python", "SQL", "Java", "JS"]</span>,
               </p>
               <p>
-                <span className="text-zinc-500">"cloud_devops":</span>{' '}
-                <span className="text-zinc-400">["AWS", "Docker", "Nginx"]</span>,
+                <span className="text-zinc-500">"dados_bi":</span>{' '}
+                <span className="text-zinc-400">["Power BI", "Pandas", "Power Apps"]</span>,
               </p>
               <p>
-                <span className="text-zinc-500">"ia_llms":</span>{' '}
-                <span className="text-zinc-400">["Groq API", "FastAPI"]</span>,
+                <span className="text-zinc-500">"backend_ia":</span>{' '}
+                <span className="text-zinc-400">["FastAPI", "Flask", "Groq API"]</span>,
               </p>
               <p>
                 <span className="text-zinc-500">"formacao":</span>{' '}
-                <span className="text-zinc-400">"SENAI Gaspar Ricardo Jr"</span>,
+                <span className="text-zinc-400">"ADS Concluído • SENAI (2026)"</span>,
               </p>
               <p>
                 <span className="text-zinc-500">"local":</span>{' '}

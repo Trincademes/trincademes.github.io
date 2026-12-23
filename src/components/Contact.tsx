@@ -47,8 +47,8 @@ export const Contact: React.FC = () => {
           Vamos Conversar?
         </h2>
         <p className="text-sm text-zinc-400 mt-2 max-w-xl">
-          Aberto a oportunidades em Desenvolvimento de Software, projetos de Backend e
-          soluções de engenharia.
+          Aberto a oportunidades júnior em desenvolvimento backend, análise de dados e
+          IA/automação.
         </p>
       </div>
 
@@ -149,7 +149,7 @@ export const Contact: React.FC = () => {
               <input
                 type="text"
                 required
-                placeholder="Oportunidade em Backend / Projeto de Software"
+                placeholder="Oportunidade Júnior em Backend / Dados / IA"
                 value={formData.subject}
                 onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                 className="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900/90 border border-white/[0.08] text-sm text-white placeholder:text-zinc-600 focus:outline-none focus:border-zinc-400 transition-colors"

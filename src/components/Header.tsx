@@ -39,7 +39,7 @@ export const Header: React.FC = () => {
                 Pedro Vieira
               </span>
               <span className="text-[10px] font-mono text-zinc-500 tracking-wider">
-                BACKEND &amp; APIs
+                BACKEND • DADOS • IA
               </span>
             </div>
           </a>

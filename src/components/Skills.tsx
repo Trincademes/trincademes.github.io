@@ -7,9 +7,9 @@ export const Skills: React.FC = () => {
 
   const categoryIcons: Record<string, React.ReactNode> = {
     'Backend & APIs': <Server className="w-4 h-4 text-zinc-300" />,
-    'DevOps, Cloud & IA': <Cloud className="w-4 h-4 text-zinc-300" />,
-    'Bancos de Dados & Linguagens': <Database className="w-4 h-4 text-zinc-300" />,
-    'Frontend & Mobile': <Layout className="w-4 h-4 text-zinc-300" />,
+    'Dados, BI & Automação': <Database className="w-4 h-4 text-zinc-300" />,
+    'IA, Cloud & Ferramentas': <Cloud className="w-4 h-4 text-zinc-300" />,
+    'Frontend & Linguagens Web': <Layout className="w-4 h-4 text-zinc-300" />,
   };
 
   return (
@@ -26,8 +26,8 @@ export const Skills: React.FC = () => {
           Tecnologias &amp; Arquitetura
         </h2>
         <p className="text-sm text-zinc-400 mt-2 max-w-xl">
-          Stacks aplicadas em projetos práticos, microsserviços, automações corporativas e
-          ambientes em nuvem.
+          Tecnologias aplicadas em projetos de backend, análise de dados, automação
+          corporativa e integrações com IA.
         </p>
       </div>
 
