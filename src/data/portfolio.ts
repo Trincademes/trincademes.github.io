@@ -79,7 +79,7 @@ export const portfolioData = {
         { address: 'pedrovieiracavalciuk@gmail.com', isPrimary: true },
         { address: 'vcavalciuk@gmail.com', isPrimary: false },
       ] as EmailContact[],
-      linkedin: 'https://www.linkedin.com/in/pedro-vieira-cavalciuk',
+      linkedin: 'https://www.linkedin.com/in/pedro-vieira-cavalciuk-26938326b',
       github: 'https://github.com/Trincademes',
     },
   },
